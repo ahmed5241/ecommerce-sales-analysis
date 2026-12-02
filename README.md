@@ -57,5 +57,5 @@ The project includes charts showing:
 
 ## 👨‍💻 Author
 Ahmed Henedy  
-Aspiring Data Analyst | Python | Data Analysis
+Junior Data Analyst | Python | Data Analysis
 Exploratory Data Analysis project using Python, Pandas, and Matplotlib to analyze sales data and discover business insights.
